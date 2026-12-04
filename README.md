@@ -28,7 +28,7 @@ Be clear about this before you rely on it.
 
 ## Quick start
 
-Requires Python 3.9+. No dependencies.
+Requires Python 3.10+. No dependencies.
 
 ```bash
 git clone <this repo> && cd skill-gate
