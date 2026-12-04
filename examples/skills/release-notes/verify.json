@@ -1,0 +1,12 @@
+{
+  "checks": [
+    {"type": "min_length", "n": 40}
+  ],
+  "steps": [
+    {"id": "changes", "text": "wrote a '## Changes' section with bullets",
+     "check": {"type": "regex", "pattern": "## Changes\\s*\\n\\s*[-*] "}},
+    {"id": "breaking", "text": "wrote a '## Breaking' section",
+     "check": {"type": "regex", "pattern": "## Breaking"}},
+    {"id": "reread", "text": "re-read the notes against the diff"}
+  ]
+}
